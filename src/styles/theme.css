@@ -1,0 +1,12 @@
+:root{
+    --primary:#2563eb;
+    --secondary:#06b6d4;
+    --background:#020617;
+    --card:#0f172a;
+    --text:#ffffff;
+    --gray:#94a3b8;
+}
+
+html{
+    scroll-behavior:smooth;
+}
