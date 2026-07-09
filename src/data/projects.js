@@ -3,6 +3,7 @@
 import packetLab from "../assets/images/projects/ip-address.png";
 import ipAddressLab from "../assets/images/projects/life-of-packet.png";
 import miniChat from "../assets/images/projects/mini-chat.png";
+import subnettingVLSM from "../assets/images/projects/subnetting-VLSM.png";
 
 const projects = [
   {
@@ -69,6 +70,30 @@ const projects = [
     ],
 
     github: "https://github.com/SimranGrak/Mini_chat_system_OOPs",
+
+    live: "",
+  },
+  {
+    id: 4,
+
+    title: "Subnetting-VLSM",
+
+    image: subnettingVLSM,
+
+    description:
+      "Designed and implemented a VLSM-based network in Cisco Packet Tracer using the 192.168.5.0/24 network. Configured routers, switches, PCs, and serial links, assigned IP addresses and default gateways, implemented static routing, and verified end-to-end connectivity through successful ping testing.",
+
+    technologies: [
+      "Cisco Packet Tracer",
+      "IPv4",
+      "Subnetting",
+      "Routing",
+      "Switching",
+      "VLSM",
+      "staticRoutes"
+    ],
+
+    github: "https://github.com/SimranGrak/subnetting-lab-VLSM",
 
     live: "",
   },
